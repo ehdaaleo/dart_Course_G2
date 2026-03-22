@@ -16,12 +16,13 @@ int getNumber() {
   //To Do : add number for another
   return 0;
 }
-// clean code 
+
+// clean code
 // variable => camel case  int firstOperand
 // method  verb   getSumForTwoNumber
-// class => Student , HomeScreen 
-// calucatoor int x, int y 
-// good comment , bad 
-// 
+// class => Student , HomeScreen
+// calucatoor int x, int y
+// good comment , bad
+//
 /*
  */
